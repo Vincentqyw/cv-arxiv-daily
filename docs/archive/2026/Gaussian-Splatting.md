@@ -1,8 +1,18 @@
 ## Gaussian Splatting (2026)
-> 40 papers, [archive 2026](./README.md)
+> 50 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows**|Guy Levy et.al.|[2611.41893](http://arxiv.org/abs/2611.41893)|<span class="null">—</span>|
+|**2026-11-30**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729](http://arxiv.org/abs/2611.41729)|<span class="null">—</span>|
+|**2026-11-30**|**Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times**|Chamuditha Jayanga Galappaththige et.al.|[2611.41353](http://arxiv.org/abs/2611.41353)|<span class="null">—</span>|
+|**2026-11-30**|**MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes**|Jinlei Wang et.al.|[2611.40836](http://arxiv.org/abs/2611.40836)|<span class="null">—</span>|
+|**2026-11-30**|**Short Paper: Rendering the Field, Obeying the Physics: Scene-Aware 3D Gaussian Splatting for Wireless Radiation Fields**|Jingzhou Shen et.al.|[2611.40706](http://arxiv.org/abs/2611.40706)|<span class="null">—</span>|
+|**2026-11-30**|**EZCAM: Data, Benchmark, and Policy for Embodied Photography**|Guanzhou Lan et.al.|[2611.40699](http://arxiv.org/abs/2611.40699)|<span class="null">—</span>|
+|**2026-11-30**|**CASSI-GS: Explicit Gaussian Splatting for Unsupervised Spectral Snapshot Compressive Imaging**|Yutaro Iwamoto et.al.|[2611.40615](http://arxiv.org/abs/2611.40615)|<span class="null">—</span>|
+|**2026-11-30**|**DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes**|Jiayi Xu et.al.|[2611.40556](http://arxiv.org/abs/2611.40556)|<span class="null">—</span>|
+|**2026-11-30**|**Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction**|Miguel Lemus et.al.|[2611.40342](http://arxiv.org/abs/2611.40342)|<span class="null">—</span>|
+|**2026-11-29**|**Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting**|Huibin Li et.al.|[2611.40152](http://arxiv.org/abs/2611.40152)|<span class="null">—</span>|
 |**2026-11-25**|**A Mesh for Every Moment**|Roy Or-El et.al.|[2611.34939](http://arxiv.org/abs/2611.34939)|**[link](https://github.com/royorel/MEMO)**|
 |**2026-11-25**|**MERLoc: Robust Robot Localization in Dynamic Environments with Pose-Based Retrieval over 3D Gaussian Splatting References**|Michael Baumgartner et.al.|[2611.34932](http://arxiv.org/abs/2611.34932)|**[link](https://github.com/allenabraham106/3D-reconstruction-by-iphone)**|
 |**2026-11-25**|**WorldExpand: Building Coherent 3D Worlds via Sparse Joint Panoramic Expansion**|Yuyang Yin et.al.|[2611.34810](http://arxiv.org/abs/2611.34810)|<span class="null">—</span>|

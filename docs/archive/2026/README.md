@@ -1,5 +1,5 @@
 ## Archive 2026
-> 977 papers
+> 1017 papers
 
 |Keyword|Papers|
 |---|---|
@@ -9,8 +9,8 @@
 |[Keypoint Detection](./Keypoint-Detection.md)|45|
 |[Image Matching](./Image-Matching.md)|74|
 |[NeRF](./NeRF.md)|140|
-|[Gaussian Splatting](./Gaussian-Splatting.md)|40|
-|[3D Reconstruction](./3D-Reconstruction.md)|40|
-|[World Model](./World-Model.md)|48|
-|[VLA and VLN](./VLA-and-VLN.md)|40|
+|[Gaussian Splatting](./Gaussian-Splatting.md)|50|
+|[3D Reconstruction](./3D-Reconstruction.md)|50|
+|[World Model](./World-Model.md)|58|
+|[VLA and VLN](./VLA-and-VLN.md)|50|
 

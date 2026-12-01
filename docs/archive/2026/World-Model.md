@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 48 papers, [archive 2026](./README.md)
+> 58 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control**|Shu Han et.al.|[2611.41903](http://arxiv.org/abs/2611.41903)|<span class="null">—</span>|
+|**2026-11-30**|**Reciprocal World Models: Mutual Refinement of Planning and Imagination**|Yifei Dong et.al.|[2611.41827](http://arxiv.org/abs/2611.41827)|**[link](https://github.com/F1y1113/RecWM)**|
+|**2026-11-30**|**RoMA: VLM as Universal Robot Policy via Environment Scaling**|Siyuan Hu et.al.|[2611.41797](http://arxiv.org/abs/2611.41797)|<span class="null">—</span>|
+|**2026-11-30**|**Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model**|Matthias Heyrman et.al.|[2611.41771](http://arxiv.org/abs/2611.41771)|**[link](https://github.com/leggedrobotics/terrain-grounded-imagination)**|
+|**2026-11-30**|**WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation**|Chengzhi Wang et.al.|[2611.41757](http://arxiv.org/abs/2611.41757)|**[link](https://github.com/alibaba-damo-academy/WorldOlympiad)**|
+|**2026-11-30**|**Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering**|Hongjin Chen et.al.|[2611.41729](http://arxiv.org/abs/2611.41729)|<span class="null">—</span>|
+|**2026-11-30**|**WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception**|Yutian Zhang et.al.|[2611.41697](http://arxiv.org/abs/2611.41697)|<span class="null">—</span>|
+|**2026-11-30**|**RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience**|Jiaqi Li et.al.|[2611.41672](http://arxiv.org/abs/2611.41672)|**[link](https://github.com/JiaqiLi404/RAAG)**|
+|**2026-11-30**|**HoloMotion-2 Technical Report**|Liu Liu et.al.|[2611.41643](http://arxiv.org/abs/2611.41643)|<span class="null">—</span>|
+|**2026-11-30**|**Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret**|Michele Viola et.al.|[2611.41627](http://arxiv.org/abs/2611.41627)|<span class="null">—</span>|
 |**2026-11-25**|**Not all world models can doubt: how training objective and architecture shape epistemic uncertainty in JEPA and RSSM world models**|Simon Baur et.al.|[2611.34830](http://arxiv.org/abs/2611.34830)|<span class="null">—</span>|
 |**2026-11-25**|**Was the Model Given the Right Action? Auditing and Repairing Action Interfaces in Navigation World Models**|Ajmain Istiak Apon et.al.|[2611.34739](http://arxiv.org/abs/2611.34739)|<span class="null">—</span>|
 |**2026-11-25**|**WorldInteract: Controllable Streaming Video Generation for Multi-Material Interactions**|Ahmed Hatem et.al.|[2611.34730](http://arxiv.org/abs/2611.34730)|<span class="null">—</span>|

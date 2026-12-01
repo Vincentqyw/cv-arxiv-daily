@@ -1,8 +1,18 @@
 ## 3D Reconstruction (2026)
-> 40 papers, [archive 2026](./README.md)
+> 50 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction**|Frano Rajič et.al.|[2611.41905](http://arxiv.org/abs/2611.41905)|<span class="null">—</span>|
+|**2026-11-30**|**FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows**|Guy Levy et.al.|[2611.41893](http://arxiv.org/abs/2611.41893)|<span class="null">—</span>|
+|**2026-11-30**|**VGGT-Long++: Optimize Scale, Align Geometry, and Adapt Online for Globally Consistent Long-Sequence 3D Reconstruction**|Rui Xu et.al.|[2611.41137](http://arxiv.org/abs/2611.41137)|<span class="null">—</span>|
+|**2026-11-30**|**Flow4RT: Seeing Motion through Geometry**|Shenhan Qian et.al.|[2611.40995](http://arxiv.org/abs/2611.40995)|<span class="null">—</span>|
+|**2026-11-30**|**CMED: Adaptive Fusion of Geometric and Learned Depth for Instrument-Scaled Endoscopy**|Xiaoqian Zhang et.al.|[2611.40751](http://arxiv.org/abs/2611.40751)|<span class="null">—</span>|
+|**2026-11-30**|**IDSet-3D: Benchmarking 3D Reconstruction against What the Views Determine**|Jialang Liu et.al.|[2611.40685](http://arxiv.org/abs/2611.40685)|<span class="null">—</span>|
+|**2026-11-29**|**Active Vision Transformers**|Nicholas Fry et.al.|[2611.39952](http://arxiv.org/abs/2611.39952)|<span class="null">—</span>|
+|**2026-11-28**|**Keystone: Proper Refinement Matters More Than Accurate SfM Initialization**|Sithu Aung et.al.|[2611.39121](http://arxiv.org/abs/2611.39121)|<span class="null">—</span>|
+|**2026-11-28**|**VGGT- $\forall$ : 3D Scene Affordance Discovery from Images Alone**|Patrick Kwon et.al.|[2611.38954](http://arxiv.org/abs/2611.38954)|<span class="null">—</span>|
+|**2026-11-28**|**MoDiR: Motion-Aware Compositional Dictionaries for Efficient Feed-Forward 4D Reconstruction**|Shuang Yang et.al.|[2611.38529](http://arxiv.org/abs/2611.38529)|<span class="null">—</span>|
 |**2026-11-25**|**Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans**|Yifan Jin et.al.|[2611.34489](http://arxiv.org/abs/2611.34489)|**[link](https://github.com/Travor278/EgoRay)**|
 |**2026-11-25**|**Embodied-VGGT: Preserving Reliable Local Geometry for Long-Sequence Reconstruction**|Yiheng Han et.al.|[2611.33964](http://arxiv.org/abs/2611.33964)|**[link](https://github.com/Ang-Sheep/Embodied-VGGT)**|
 |**2026-11-25**|**Revisiting Monocular In-Hand Object Scanning: Dataset, Pose Estimation, and Surface Reconstruction**|Di Wu et.al.|[2611.33824](http://arxiv.org/abs/2611.33824)|<span class="null">—</span>|
