@@ -1,8 +1,16 @@
 ## Image Matching (2026)
-> 74 papers, [archive 2026](./README.md)
+> 82 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](http://arxiv.org/abs/2612.05684)|<span class="null">—</span>|
+|**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](http://arxiv.org/abs/2612.03910)|<span class="null">—</span>|
+|**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](http://arxiv.org/abs/2612.01372)|<span class="null">—</span>|
+|**2026-12-01**|**Booster++: Structured Context Learning for Local Descriptor Enhancement**|Wenhao Lin et.al.|[2612.01161](http://arxiv.org/abs/2612.01161)|<span class="null">—</span>|
+|**2026-12-01**|**UniMedMICS: Generalizing Training-free Universal Multimodal In-Context 3D Medical Image Segmentation**|Soumitri Chattopadhyay et.al.|[2612.01001](http://arxiv.org/abs/2612.01001)|**[link](https://github.com/ucsdbiag/UniMedMICS)**|
+|**2026-11-28**|**Keystone: Proper Refinement Matters More Than Accurate SfM Initialization**|Sithu Aung et.al.|[2611.39121](http://arxiv.org/abs/2611.39121)|<span class="null">—</span>|
+|**2026-11-26**|**BRIEF Parameter Analysis and the Colour Extension for Texture Classification**|Qinhao Wu et.al.|[2611.36688](http://arxiv.org/abs/2611.36688)|<span class="null">—</span>|
+|**2026-11-26**|**HotSpotter to HardSpotter: Animal Re-Identification from Local Matches Above Chance**|Fedor Zolotarev et.al.|[2611.36112](http://arxiv.org/abs/2611.36112)|<span class="null">—</span>|
 |**2026-11-24**|**Learning Agent States for Latent Action Modeling**|Shaoan Xie et.al.|[2611.32017](http://arxiv.org/abs/2611.32017)|**[link](https://github.com/Mid-Push/Agent-State-LAM)**|
 |**2026-11-22**|**Separating Action Allocation from Image Matching in Visual Token Routing**|Chenxi Wang et.al.|[2611.29477](http://arxiv.org/abs/2611.29477)|<span class="null">—</span>|
 |**2026-11-20**|**Which Dwarf Is This? Doppeldwarf-306 and Near-Identical Instance Retrieval**|Turhan Can Kargin et.al.|[2611.27490](http://arxiv.org/abs/2611.27490)|**[link](https://github.com/turhancan97/doppeldwarf-306)**|

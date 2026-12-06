@@ -1,8 +1,18 @@
 ## NeRF (2026)
-> 140 papers, [archive 2026](./README.md)
+> 150 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**HeSIV: Heterogeneous System Identification from Videos**|Zhewen Zheng et.al.|[2612.06279](http://arxiv.org/abs/2612.06279)|<span class="null">—</span>|
+|**2026-12-03**|**EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting**|Tanveer Younis et.al.|[2612.05541](http://arxiv.org/abs/2612.05541)|<span class="null">—</span>|
+|**2026-12-02**|**TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering**|Teng Wang et.al.|[2612.03164](http://arxiv.org/abs/2612.03164)|<span class="null">—</span>|
+|**2026-12-02**|**CalibGS: Calibrated Selective Geometric Completion for 3D Gaussian Splatting**|Yizhao Wang et.al.|[2612.03163](http://arxiv.org/abs/2612.03163)|**[link](https://github.com/zqeslwyz/CalibGS)**|
+|**2026-12-02**|**MCSP: Incorporating multi-view coherence and shape priors in diffusion models for tooth generation**|Yan Tian et.al.|[2612.02959](http://arxiv.org/abs/2612.02959)|<span class="null">—</span>|
+|**2026-11-29**|**Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting**|Huibin Li et.al.|[2611.40152](http://arxiv.org/abs/2611.40152)|<span class="null">—</span>|
+|**2026-11-28**|**SimpleTet - A Simple Tetrahedral Mesh Representation for Novel View Synthesis**|Patrik Beliansky et.al.|[2611.39165](http://arxiv.org/abs/2611.39165)|<span class="null">—</span>|
+|**2026-11-27**|**WIS3R: Watermarking Images with Zero-Shot Survival across 3D Reconstructors**|Akis Iochanas et.al.|[2611.38206](http://arxiv.org/abs/2611.38206)|<span class="null">—</span>|
+|**2026-11-26**|**ARCH3D: Agentic Reconstruction of hierarCHical 3D building models**|Ruiqi Cui et.al.|[2611.36220](http://arxiv.org/abs/2611.36220)|<span class="null">—</span>|
+|**2026-11-26**|**Seeing a Watermark through Insects: Cavity Splatting in 3D Gaussian Scenes**|Yang Chen et.al.|[2611.35523](http://arxiv.org/abs/2611.35523)|<span class="null">—</span>|
 |**2026-11-25**|**ProPolar: Progressive Polar Decomposition for Implicit Neural Representations**|Pureum Kim et.al.|[2611.33567](http://arxiv.org/abs/2611.33567)|<span class="null">—</span>|
 |**2026-11-24**|**FOCI: Trajectory Optimization on Gaussian Splats for Gaussian Robots**|Mario Gomez Andreu et.al.|[2611.33380](http://arxiv.org/abs/2611.33380)|**[link](https://github.com/leggedrobotics/foci)**|
 |**2026-11-20**|**PennyGS: Full Resolution 3DGS Training in Minutes on Consumer GPUs**|Nicholas Jing Shou Nge et.al.|[2611.27525](http://arxiv.org/abs/2611.27525)|<span class="null">—</span>|

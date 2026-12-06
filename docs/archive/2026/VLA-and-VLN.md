@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 50 papers, [archive 2026](./README.md)
+> 60 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|<span class="null">—</span>|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252](http://arxiv.org/abs/2612.06252)|<span class="null">—</span>|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|<span class="null">—</span>|
+|**2026-12-03**|**Exploration through Splicing**|Itay Hazan et.al.|[2612.06076](http://arxiv.org/abs/2612.06076)|<span class="null">—</span>|
+|**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Lei Huang et.al.|[2612.06067](http://arxiv.org/abs/2612.06067)|<span class="null">—</span>|
+|**2026-12-03**|**DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks**|Minghao Liu et.al.|[2612.06043](http://arxiv.org/abs/2612.06043)|<span class="null">—</span>|
+|**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007](http://arxiv.org/abs/2612.06007)|<span class="null">—</span>|
+|**2026-12-03**|**Next-WAM: Any-to-any World Action Model for Robotic Manipulation**|Dongming Wu et.al.|[2612.05971](http://arxiv.org/abs/2612.05971)|<span class="null">—</span>|
+|**2026-12-03**|**Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures**|Xing Gao et.al.|[2612.05836](http://arxiv.org/abs/2612.05836)|<span class="null">—</span>|
+|**2026-12-03**|**Learning Task Completion: Unified Training for VLA and Egocentric Video**|Binjie Zhang et.al.|[2612.05789](http://arxiv.org/abs/2612.05789)|<span class="null">—</span>|
 |**2026-11-30**|**Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections**|Jae Hun Hwang et.al.|[2611.41730](http://arxiv.org/abs/2611.41730)|<span class="null">—</span>|
 |**2026-11-30**|**Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals**|Aditya Parameshwaran et.al.|[2611.41679](http://arxiv.org/abs/2611.41679)|<span class="null">—</span>|
 |**2026-11-30**|**RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience**|Jiaqi Li et.al.|[2611.41672](http://arxiv.org/abs/2611.41672)|**[link](https://github.com/JiaqiLi404/RAAG)**|
