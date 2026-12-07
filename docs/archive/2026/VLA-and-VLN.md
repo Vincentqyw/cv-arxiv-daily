@@ -3,10 +3,10 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|<span class="null">—</span>|
-|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252](http://arxiv.org/abs/2612.06252)|<span class="null">—</span>|
+|**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|**[link](https://github.com/mlnjsh/ai-research-radar)**|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252](http://arxiv.org/abs/2612.06252)|**[link](https://github.com/XinyueZhuXY/agentic-data-curation)**|
 |**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|<span class="null">—</span>|
-|**2026-12-03**|**Exploration through Splicing**|Itay Hazan et.al.|[2612.06076](http://arxiv.org/abs/2612.06076)|<span class="null">—</span>|
+|**2026-12-03**|**Exploration through Splicing**|Itay Hazan et.al.|[2612.06076](http://arxiv.org/abs/2612.06076)|**[link](https://github.com/amani-td/World-models)**|
 |**2026-12-03**|**Scaling Neural Network Verification with Distributed $αβ$ -CROWN**|Lei Huang et.al.|[2612.06067](http://arxiv.org/abs/2612.06067)|<span class="null">—</span>|
 |**2026-12-03**|**DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks**|Minghao Liu et.al.|[2612.06043](http://arxiv.org/abs/2612.06043)|<span class="null">—</span>|
 |**2026-12-03**|**DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models**|Lin Sha et.al.|[2612.06007](http://arxiv.org/abs/2612.06007)|<span class="null">—</span>|
@@ -25,7 +25,7 @@
 |**2026-11-30**|**Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection**|Yikai Zheng et.al.|[2611.41455](http://arxiv.org/abs/2611.41455)|<span class="null">—</span>|
 |**2026-11-25**|**Cairn: Object-Centric 3D Trajectory Priors for Steering Frozen VLAs**|Agelos Kratimenos et.al.|[2611.34914](http://arxiv.org/abs/2611.34914)|**[link](https://github.com/mlnjsh/ai-research-radar)**|
 |**2026-11-25**|**RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies**|Insup Lee et.al.|[2611.34864](http://arxiv.org/abs/2611.34864)|**[link](https://github.com/mlnjsh/ai-research-radar)**|
-|**2026-11-25**|**Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents**|Yuxiang Lai et.al.|[2611.34778](http://arxiv.org/abs/2611.34778)|<span class="null">—</span>|
+|**2026-11-25**|**Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents**|Yuxiang Lai et.al.|[2611.34778](http://arxiv.org/abs/2611.34778)|**[link](https://github.com/google-research/x-as-policies)**|
 |**2026-11-25**|**A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models**|Yuhao Luo et.al.|[2611.34698](http://arxiv.org/abs/2611.34698)|<span class="null">—</span>|
 |**2026-11-25**|**RoboEvo $^2$ : Recursive Robot Self-Improvement via Harness-Policy Co-Evolution**|Chenzhi Liu et.al.|[2611.34675](http://arxiv.org/abs/2611.34675)|**[link](https://github.com/kaiknower/RoboEvo2)**|
 |**2026-11-25**|**Nav4Manip: From Navigation to Dexterous Mobile Manipulation through Co-Evolution**|Yusen Feng et.al.|[2611.34655](http://arxiv.org/abs/2611.34655)|<span class="null">—</span>|
