@@ -1,8 +1,17 @@
 ## SFM (2026)
-> 140 papers, [archive 2026](./README.md)
+> 149 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Adapting Speech Foundation Models for Target-Speaker ASR via Prefix-Based Enrollment-Mixture Attention**|Yushi Wang et.al.|[2612.17066](http://arxiv.org/abs/2612.17066)|<span class="null">—</span>|
+|**2026-12-10**|**Unlocking 3D in Video DiTs: Camera Adapters with SfM Supervision**|Ahmed Bourouis et.al.|[2612.16999](http://arxiv.org/abs/2612.16999)|<span class="null">—</span>|
+|**2026-12-09**|**Learning to find printed layers in concrete point clouds**|Honghui Du et.al.|[2612.14293](http://arxiv.org/abs/2612.14293)|<span class="null">—</span>|
+|**2026-12-09**|**Geometric quality assessment of 3D-printed concrete using structure from motion point clouds**|Honghui Du et.al.|[2612.14292](http://arxiv.org/abs/2612.14292)|<span class="null">—</span>|
+|**2026-12-07**|**Structure-from-Motion by Looping a Feedforward Transformer**|Linfei Pan et.al.|[2612.10865](http://arxiv.org/abs/2612.10865)|<span class="null">—</span>|
+|**2026-12-07**|**ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar**|Simon Archieri et.al.|[2612.10819](http://arxiv.org/abs/2612.10819)|<span class="null">—</span>|
+|**2026-12-06**|**Unveiling the Quenching Mode of Dwarf Galaxies Beyond Redshift z = 1 with JWST Image Stacking**|Yubin Li et.al.|[2612.09424](http://arxiv.org/abs/2612.09424)|<span class="null">—</span>|
+|**2026-12-04**|**WireDiT: A Vertex-Slot Diffusion Transformer for 3D Wireframe Reconstruction**|Jan Skvrna et.al.|[2612.08223](http://arxiv.org/abs/2612.08223)|<span class="null">—</span>|
+|**2026-12-04**|**The GECKOS survey: The Stars We Made Along the Way -- Star Formation Histories of Milky Way Analogues from the Magneticum Cosmological Simulations**|Silvio Fortuné et.al.|[2612.08192](http://arxiv.org/abs/2612.08192)|<span class="null">—</span>|
 |**2026-11-30**|**Scaffold3D: SfM-Conditioned Pointmap Prediction for Multi-View 3D Reconstruction**|Frano Rajič et.al.|[2611.41905](http://arxiv.org/abs/2611.41905)|<span class="null">—</span>|
 |**2026-11-30**|**DesignOrbit: Exploring the Unseen Sides of a Design in Context from a Single Image**|I-Ting Tsai et.al.|[2611.41904](http://arxiv.org/abs/2611.41904)|<span class="null">—</span>|
 |**2026-11-30**|**Beyond Pairwise Similarity: Efficient Token Compression via Spatiotemporal Basis Construction in Video Large Language Models**|Jiale Xin et.al.|[2611.41374](http://arxiv.org/abs/2611.41374)|<span class="null">—</span>|
