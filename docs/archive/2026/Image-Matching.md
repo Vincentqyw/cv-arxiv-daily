@@ -3,7 +3,7 @@
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-12-03**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](http://arxiv.org/abs/2612.05684)|<span class="null">—</span>|
+|**2026-12-03**|**Punctum: Selective Token Extraction and Evidence Adaptation for AI-Generated Video Detection**|Haojin He et.al.|[2612.05684](http://arxiv.org/abs/2612.05684)|**[link](https://github.com/hehaojin/Punctum)**|
 |**2026-12-02**|**MicroGlue: Local Feature Matching and Translation Estimation for Stitching Materials Micrographs**|Zhiming Wu et.al.|[2612.03910](http://arxiv.org/abs/2612.03910)|<span class="null">—</span>|
 |**2026-12-01**|**Accurate and robust 3D reconstruction of wind turbine blade leading edges from high-resolution images**|Jonathan Sterckx et.al.|[2612.01372](http://arxiv.org/abs/2612.01372)|<span class="null">—</span>|
 |**2026-12-01**|**Booster++: Structured Context Learning for Local Descriptor Enhancement**|Wenhao Lin et.al.|[2612.01161](http://arxiv.org/abs/2612.01161)|<span class="null">—</span>|
@@ -34,7 +34,7 @@
 |**2026-10-16**|**DinoMUSE: A DINOv2-guided Framework for Unsupervised Lateral Motion Estimation in Ultrasound Elastography**|Xiyao Meng et.al.|[2610.24020](http://arxiv.org/abs/2610.24020)|<span class="null">—</span>|
 |**2026-10-15**|**CLAD: Keypoint Matching Using Global Line Correspondences**|Masaki Satoh et.al.|[2610.21409](http://arxiv.org/abs/2610.21409)|<span class="null">—</span>|
 |**2026-10-12**|**The Value of Being Wrong: Self-Mined Visual In-Context Learning from Errors**|Shu Zhao et.al.|[2610.16977](http://arxiv.org/abs/2610.16977)|<span class="null">—</span>|
-|**2026-10-09**|**Efficient Confidence-Aware Densification for 3DGS**|Manuel Hofer et.al.|[2610.13541](http://arxiv.org/abs/2610.13541)|<span class="null">—</span>|
+|**2026-10-09**|**Efficient Confidence-Aware Densification for 3DGS**|Manuel Hofer et.al.|[2610.13541](http://arxiv.org/abs/2610.13541)|**[link](https://github.com/nerficg-project/4EVER)**|
 |**2026-10-05**|**WildMatch: Weakly Supervised Image Matcher Adaptation for Wildlife Re-Identification**|Turhan Can Kargin et.al.|[2610.07384](http://arxiv.org/abs/2610.07384)|**[link](https://github.com/turhancan97/WildMatch)**|
 |**2026-10-02**|**Geometry-Aligned Semantic Matching for Cross-Modal Planar Image Registration**|Zhiwei Wang et.al.|[2610.03167](http://arxiv.org/abs/2610.03167)|<span class="null">—</span>|
 |**2026-09-30**|**EPIC: Epipolar-Consistent 360° Immersive Stereo Video Generation**|Debabrata Mandal et.al.|[2609.38689](http://arxiv.org/abs/2609.38689)|<span class="null">—</span>|

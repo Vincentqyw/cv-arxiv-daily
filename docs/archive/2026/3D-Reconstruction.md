@@ -32,7 +32,7 @@
 |**2026-11-25**|**MaskedVGGT: Masked Multi-View Transformers Are Scalable 3D Learners**|Zichen Zou et.al.|[2611.32297](http://arxiv.org/abs/2611.32297)|<span class="null">—</span>|
 |**2026-11-24**|**MoGe-4D: Efficient, Flexible, and Unified Dense 4D Reconstruction and Tracking**|Ruicheng Wang et.al.|[2611.32198](http://arxiv.org/abs/2611.32198)|<span class="null">—</span>|
 |**2026-11-24**|**Xtream: An Explicit Metric State for Large-Scale Streaming Reconstruction**|Ernesto Lozano et.al.|[2611.31757](http://arxiv.org/abs/2611.31757)|<span class="null">—</span>|
-|**2026-11-23**|**Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models**|Yukun Shi et.al.|[2611.31478](http://arxiv.org/abs/2611.31478)|<span class="null">—</span>|
+|**2026-11-23**|**Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models**|Yukun Shi et.al.|[2611.31478](http://arxiv.org/abs/2611.31478)|**[link](https://github.com/Ricky-S/which-way-is-up)**|
 |**2026-11-05**|**MOMASPLAT: Dynamic Novel-View Demonstration Augmentation for Mobile Manipulation**|Sateesh Kumar et.al.|[2611.08372](http://arxiv.org/abs/2611.08372)|<span class="null">—</span>|
 |**2026-11-05**|**Rotation Is Token-Blind: A Structural Criterion for Post-Training Quantization of Feed-Forward Geometry Transformers**|Huanfei He et.al.|[2611.07955](http://arxiv.org/abs/2611.07955)|<span class="null">—</span>|
 |**2026-11-05**|**Georeferenced Cross-View 3D Reconstruction from Ground and Satellite Images**|David G. Shatwell et.al.|[2611.07575](http://arxiv.org/abs/2611.07575)|<span class="null">—</span>|
