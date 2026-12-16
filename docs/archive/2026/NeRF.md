@@ -1,8 +1,18 @@
 ## NeRF (2026)
-> 150 papers, [archive 2026](./README.md)
+> 160 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](http://arxiv.org/abs/2612.25140)|<span class="null">—</span>|
+|**2026-12-15**|**PNFSurf: Gaussian Surface Reconstruction Guided by Projective Normal Fields**|Jianan Zou et.al.|[2612.24706](http://arxiv.org/abs/2612.24706)|<span class="null">—</span>|
+|**2026-12-14**|**DAMN-GS: Decoupled Appearance and Motion for Non-rigid Gaussian Splatting**|Mahtab Dahaghin et.al.|[2612.22321](http://arxiv.org/abs/2612.22321)|<span class="null">—</span>|
+|**2026-12-14**|**Better Starts, Better Splats: Rethinking Initialization during 3D Gaussian Densification**|Yusong Qin et.al.|[2612.21400](http://arxiv.org/abs/2612.21400)|**[link](https://github.com/qinqinzi779977/3DGS)**|
+|**2026-12-10**|**NeuSOGA2.5D: Multi-View Neuro-Symbolic Implicit Geometric Abstraction**|Qingde Li et.al.|[2612.16721](http://arxiv.org/abs/2612.16721)|<span class="null">—</span>|
+|**2026-12-09**|**HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices**|Sewoong Park et.al.|[2612.14477](http://arxiv.org/abs/2612.14477)|<span class="null">—</span>|
+|**2026-12-08**|**Toward Accurate and Generalized Multi-View 3D Object Removal with Diffusion**|Xihao Guo et.al.|[2612.12569](http://arxiv.org/abs/2612.12569)|<span class="null">—</span>|
+|**2026-12-08**|**DCGS: Diffusion-Prior-Guided Controllable Style Transfer for 3D Gaussian Splatting**|Boyu He et.al.|[2612.12538](http://arxiv.org/abs/2612.12538)|<span class="null">—</span>|
+|**2026-12-07**|**DMVA-GS: Depth-guided Generalizable 3D Gaussian Splatting with Multi-scale Voxel Attention Fusion**|Shu Chen et.al.|[2612.10864](http://arxiv.org/abs/2612.10864)|**[link](https://github.com/XTU-PR-LAB/DMVA-GS)**|
+|**2026-12-07**|**IntrinsicGrid: Fast Material-Aware 3D Intrinsic Decomposition and Editing on Sparse Voxel Grids**|Zihang Zhang et.al.|[2612.10270](http://arxiv.org/abs/2612.10270)|<span class="null">—</span>|
 |**2026-12-03**|**HeSIV: Heterogeneous System Identification from Videos**|Zhewen Zheng et.al.|[2612.06279](http://arxiv.org/abs/2612.06279)|<span class="null">—</span>|
 |**2026-12-03**|**EGSplat: Multiview Evidence-Guided Optimization for Sparse-View 3D Gaussian Splatting**|Tanveer Younis et.al.|[2612.05541](http://arxiv.org/abs/2612.05541)|<span class="null">—</span>|
 |**2026-12-02**|**TrustGS: Trustworthy 3D Gaussian Splatting via Uncertainty-Modulated Rendering**|Teng Wang et.al.|[2612.03164](http://arxiv.org/abs/2612.03164)|<span class="null">—</span>|

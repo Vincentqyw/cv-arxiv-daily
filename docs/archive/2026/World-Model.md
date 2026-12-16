@@ -1,8 +1,18 @@
 ## World Model (2026)
-> 68 papers, [archive 2026](./README.md)
+> 78 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Tour the World Using Internet Photos**|Laith Tahboub et.al.|[2612.25140](http://arxiv.org/abs/2612.25140)|<span class="null">—</span>|
+|**2026-12-15**|**BADAS-3-Edge: A Driving World Model That Runs on the Dashcam**|Roni Goldshmidt et.al.|[2612.25011](http://arxiv.org/abs/2612.25011)|<span class="null">—</span>|
+|**2026-12-15**|**CSVR: Code as a World Simulator, Video Models as Real-Time Renderers**|Junhao Chen et.al.|[2612.25010](http://arxiv.org/abs/2612.25010)|<span class="null">—</span>|
+|**2026-12-15**|**HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling**|Xinjiang Wang et.al.|[2612.24933](http://arxiv.org/abs/2612.24933)|<span class="null">—</span>|
+|**2026-12-15**|**Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors**|Carmen Wang et.al.|[2612.24874](http://arxiv.org/abs/2612.24874)|<span class="null">—</span>|
+|**2026-12-15**|**Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video**|Pingxin Ku et.al.|[2612.24835](http://arxiv.org/abs/2612.24835)|<span class="null">—</span>|
+|**2026-12-15**|**Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control**|Hang Zhou et.al.|[2612.24638](http://arxiv.org/abs/2612.24638)|<span class="null">—</span>|
+|**2026-12-15**|**World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation**|Xilai Li et.al.|[2612.24587](http://arxiv.org/abs/2612.24587)|<span class="null">—</span>|
+|**2026-12-15**|**Film World Model: Films as Observations of Executable Worlds**|Jialong Zuo et.al.|[2612.24488](http://arxiv.org/abs/2612.24488)|<span class="null">—</span>|
+|**2026-12-15**|**CoFa-Plan: Compact Factorized World Models for Generative Visual Planning**|Yilun Wu et.al.|[2612.24422](http://arxiv.org/abs/2612.24422)|<span class="null">—</span>|
 |**2026-12-03**|**Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours**|Jerry Xiong et.al.|[2612.06312](http://arxiv.org/abs/2612.06312)|**[link](https://github.com/PLAN-Lab/WDDQ)**|
 |**2026-12-03**|**Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients**|Tianhao Zang et.al.|[2612.06199](http://arxiv.org/abs/2612.06199)|<span class="null">—</span>|
 |**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|**[link](https://github.com/amani-td/World-models)**|

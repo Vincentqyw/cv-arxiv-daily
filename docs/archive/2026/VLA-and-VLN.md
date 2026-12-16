@@ -1,8 +1,18 @@
 ## VLA and VLN (2026)
-> 60 papers, [archive 2026](./README.md)
+> 70 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Hierarchical Policy Learning for Dexterous Manipulation: Status and Future**|Yunsong Zhou et.al.|[2612.24999](http://arxiv.org/abs/2612.24999)|<span class="null">—</span>|
+|**2026-12-15**|**Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors**|Wenrui Xie et.al.|[2612.24864](http://arxiv.org/abs/2612.24864)|<span class="null">—</span>|
+|**2026-12-15**|**Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention**|Guiyi Wu et.al.|[2612.24820](http://arxiv.org/abs/2612.24820)|<span class="null">—</span>|
+|**2026-12-15**|**Predicting Semantic Latents for Robust and Efficient World-Action Models**|Yiming Gong et.al.|[2612.24777](http://arxiv.org/abs/2612.24777)|<span class="null">—</span>|
+|**2026-12-15**|**Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time**|Qianpu Sun et.al.|[2612.24688](http://arxiv.org/abs/2612.24688)|<span class="null">—</span>|
+|**2026-12-15**|**CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly**|Kei Suzuki et.al.|[2612.24612](http://arxiv.org/abs/2612.24612)|<span class="null">—</span>|
+|**2026-12-15**|**PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation**|Zhiwei Yang et.al.|[2612.24579](http://arxiv.org/abs/2612.24579)|<span class="null">—</span>|
+|**2026-12-15**|**Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video**|Albert Wilcox et.al.|[2612.24470](http://arxiv.org/abs/2612.24470)|<span class="null">—</span>|
+|**2026-12-15**|**Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems**|Wanfang Yang et.al.|[2612.24283](http://arxiv.org/abs/2612.24283)|<span class="null">—</span>|
+|**2026-12-15**|**Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution**|Weicheng Zheng et.al.|[2612.24279](http://arxiv.org/abs/2612.24279)|**[link](https://github.com/Tsinghua-MARS-Lab/AgenticDrive)**|
 |**2026-12-03**|**Introspective Features for Failure Prediction in Vision-Language-Action Models**|Ziyao Shangguan et.al.|[2612.06308](http://arxiv.org/abs/2612.06308)|**[link](https://github.com/mlnjsh/ai-research-radar)**|
 |**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252](http://arxiv.org/abs/2612.06252)|**[link](https://github.com/XinyueZhuXY/agentic-data-curation)**|
 |**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|<span class="null">—</span>|

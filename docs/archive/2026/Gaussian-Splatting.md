@@ -1,8 +1,18 @@
 ## Gaussian Splatting (2026)
-> 60 papers, [archive 2026](./README.md)
+> 70 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-15**|**Scene2Flow: Evaluating End-to-End Autonomous Driving Beyond the Ego Vehicle**|Yuanbiao Cao et.al.|[2612.24753](http://arxiv.org/abs/2612.24753)|<span class="null">—</span>|
+|**2026-12-15**|**RSSS: Real-to-Sim-to-Swarm for Scalable Vision-Only Elastic Formation Navigation**|Shiyuan Yang et.al.|[2612.24555](http://arxiv.org/abs/2612.24555)|<span class="null">—</span>|
+|**2026-12-15**|**NavHumans: Safety-Critical Pedestrian Scenarios for Post-Training and Closed-Loop Evaluation**|Mariia Gladkova et.al.|[2612.24126](http://arxiv.org/abs/2612.24126)|<span class="null">—</span>|
+|**2026-12-15**|**ScatterFoam: Relightable 3D Shape Reconstruction of Translucent Objects with Subsurface Scattering on Voronoi Tessellations**|Yu Fan et.al.|[2612.24039](http://arxiv.org/abs/2612.24039)|<span class="null">—</span>|
+|**2026-12-15**|**LargeGS: Efficient Gaussian Splatting Training for Large-Scale UAV Scene Reconstruction**|Lin Chen et.al.|[2612.23870](http://arxiv.org/abs/2612.23870)|<span class="null">—</span>|
+|**2026-12-15**|**PivotSplat: Geometrically Accurate Feed-Forward Gaussian Splatting from Dense Views**|Yibin Zhao et.al.|[2612.23577](http://arxiv.org/abs/2612.23577)|<span class="null">—</span>|
+|**2026-12-14**|**TV-GS: Triplane Video-based Dynamic 3D Gaussian Splatting Representation for 2D Video Coding**|Birendra Kathariya et.al.|[2612.23454](http://arxiv.org/abs/2612.23454)|<span class="null">—</span>|
+|**2026-12-14**|**Anchor Tracking and Prediction with Triplane Channel-to-Spatial Mapping for Dynamic Gaussian Splatting Compression**|Birendra Kathariya et.al.|[2612.23390](http://arxiv.org/abs/2612.23390)|<span class="null">—</span>|
+|**2026-12-14**|**Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning**|Khiem Vuong et.al.|[2612.22924](http://arxiv.org/abs/2612.22924)|<span class="null">—</span>|
+|**2026-12-14**|**HGS-Former: Hodge-Filtered Simplicial Reasoning and 2D Gaussian Splatting for Single-Image Deraining**|Yuhan Chen et.al.|[2612.22742](http://arxiv.org/abs/2612.22742)|<span class="null">—</span>|
 |**2026-12-03**|**Cluster-Robust Information Fusion for RGB-D Gaussian Splatting SLAM in Degenerate Scenes**|Gaia Borghi et.al.|[2612.06255](http://arxiv.org/abs/2612.06255)|<span class="null">—</span>|
 |**2026-12-03**|**KeyLoc: Keypoints, Not Gaussians, as Landmarks for Visual Relocalization**|Wenlei Yang et.al.|[2612.05821](http://arxiv.org/abs/2612.05821)|<span class="null">—</span>|
 |**2026-12-03**|**ML-2DGS: Real-Time 2D Gaussian Image Fitting for Individual Targets via Learned Gradient Dynamics**|Simon Tibensky et.al.|[2612.05695](http://arxiv.org/abs/2612.05695)|<span class="null">—</span>|
