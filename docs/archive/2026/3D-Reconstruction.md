@@ -1,12 +1,18 @@
 ## 3D Reconstruction (2026)
-> 70 papers, [archive 2026](./README.md)
+> 76 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Turn or Move? Vision-Language Models Cannot Tell When the Camera Does Both**|Hung-Jen Chen et.al.|[2612.29751](http://arxiv.org/abs/2612.29751)|<span class="null">—</span>|
+|**2026-12-17**|**Bridging Scene Generation and Reconstruction through Anchor-Guided Correspondences**|Jinshen Zhang et.al.|[2612.28724](http://arxiv.org/abs/2612.28724)|<span class="null">—</span>|
+|**2026-12-17**|**GAF-WAM: Geometry-Aligned Features for Direct Geometric Conditioning within the Action Expert in World Action Models**|Ying Chai et.al.|[2612.28387](http://arxiv.org/abs/2612.28387)|<span class="null">—</span>|
+|**2026-12-16**|**Knowing Is Not Acting: When Better Representations Fail to Improve Robot Control**|Qihang Chen et.al.|[2612.26909](http://arxiv.org/abs/2612.26909)|<span class="null">—</span>|
+|**2026-12-16**|**LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation**|Zonghui Hua et.al.|[2612.26008](http://arxiv.org/abs/2612.26008)|<span class="null">—</span>|
+|**2026-12-16**|**Coop3rSLAM: Infrastructure-less Cooperative SLAM with Feed-forward 3D Reconstruction Priors**|Justin Yue et.al.|[2612.25705](http://arxiv.org/abs/2612.25705)|<span class="null">—</span>|
 |**2026-12-15**|**Plann3r: Predicting Planning Costs Grounded in 3D**|Aditya Vadali et.al.|[2612.24826](http://arxiv.org/abs/2612.24826)|<span class="null">—</span>|
 |**2026-12-15**|**DeCo: Training-Free Basis Maps for Depth Correction**|Ludvig Dillén et.al.|[2612.24222](http://arxiv.org/abs/2612.24222)|**[link](https://github.com/LudvigDillen/DeCo)**|
 |**2026-12-15**|**Magnifier3R: A Feed-Forward 3R Framework for Ultra High-Resolution Aerial Imagery**|Liyuan Lou et.al.|[2612.24119](http://arxiv.org/abs/2612.24119)|<span class="null">—</span>|
-|**2026-12-15**|**FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image**|Cheng Peng et.al.|[2612.23969](http://arxiv.org/abs/2612.23969)|<span class="null">—</span>|
+|**2026-12-16**|**FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image**|Cheng Peng et.al.|[2612.23969](http://arxiv.org/abs/2612.23969)|<span class="null">—</span>|
 |**2026-12-15**|**CROSS 2: Multi-Session Mapping with Change-Robust Relocalization**|Jiaming Wang et.al.|[2612.23926](http://arxiv.org/abs/2612.23926)|<span class="null">—</span>|
 |**2026-12-15**|**SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision**|Romain Hardy et.al.|[2612.23533](http://arxiv.org/abs/2612.23533)|<span class="null">—</span>|
 |**2026-12-14**|**GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**|Qi Wu et.al.|[2612.22925](http://arxiv.org/abs/2612.22925)|<span class="null">—</span>|

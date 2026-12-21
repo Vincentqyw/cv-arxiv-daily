@@ -1,8 +1,15 @@
 ## Visual Localization (2026)
-> 232 papers, [archive 2026](./README.md)
+> 239 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-17**|**Brain-Guided Personalized Calibration for EEG-to-Image Retrieval Beyond Encoder Adaptation**|Kilichbek Haydarov et.al.|[2612.28754](http://arxiv.org/abs/2612.28754)|<span class="null">—</span>|
+|**2026-12-17**|**Few-Shot Transductive Retrieval for Robust MRI Quality Checks**|Krisztian Koos et.al.|[2612.28566](http://arxiv.org/abs/2612.28566)|<span class="null">—</span>|
+|**2026-12-17**|**Mid-level visual statistics, not semantic embeddings, are the right target for EEG image retrieval**|Jaime Delgado Saa et.al.|[2612.28299](http://arxiv.org/abs/2612.28299)|<span class="null">—</span>|
+|**2026-12-17**|**CrossViewReasoner: Spatial Reasoning for Active Perception**|Zhongyao Tuo et.al.|[2612.28172](http://arxiv.org/abs/2612.28172)|**[link](https://github.com/ZhongyaoTuo/CrossViewReasoner)**|
+|**2026-12-17**|**Privacy-Preserving Token Adaptation for Geometric Foundation Models**|Yunpeng Zhou et.al.|[2612.28099](http://arxiv.org/abs/2612.28099)|<span class="null">—</span>|
+|**2026-12-16**|**InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance**|Dong Han et.al.|[2612.27171](http://arxiv.org/abs/2612.27171)|<span class="null">—</span>|
+|**2026-12-16**|**Conformal Prediction for Reliable Visual Place Recognition**|Amanuel S. Gebreyesus et.al.|[2612.26890](http://arxiv.org/abs/2612.26890)|<span class="null">—</span>|
 |**2026-12-15**|**A foundation model of visual brain activity across modalities and species**|Dongyang Li et.al.|[2612.24909](http://arxiv.org/abs/2612.24909)|<span class="null">—</span>|
 |**2026-12-15**|**Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization**|Evania Cheng et.al.|[2612.24630](http://arxiv.org/abs/2612.24630)|<span class="null">—</span>|
 |**2026-12-15**|**Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models**|Fan Xu et.al.|[2612.24609](http://arxiv.org/abs/2612.24609)|**[link](https://github.com/StevenXuf/MLLMBasedCIR4GLAM)**|
