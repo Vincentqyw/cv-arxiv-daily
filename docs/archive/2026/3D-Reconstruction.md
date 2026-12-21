@@ -15,7 +15,7 @@
 |**2026-12-16**|**FlexAvatar++: Reconstructing Animatable Gaussian Head Avatars from a Single Image**|Cheng Peng et.al.|[2612.23969](http://arxiv.org/abs/2612.23969)|<span class="null">—</span>|
 |**2026-12-15**|**CROSS 2: Multi-Session Mapping with Change-Robust Relocalization**|Jiaming Wang et.al.|[2612.23926](http://arxiv.org/abs/2612.23926)|<span class="null">—</span>|
 |**2026-12-15**|**SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision**|Romain Hardy et.al.|[2612.23533](http://arxiv.org/abs/2612.23533)|<span class="null">—</span>|
-|**2026-12-14**|**GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**|Qi Wu et.al.|[2612.22925](http://arxiv.org/abs/2612.22925)|<span class="null">—</span>|
+|**2026-12-14**|**GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors**|Qi Wu et.al.|[2612.22925](http://arxiv.org/abs/2612.22925)|**[link](https://github.com/szqwu/GenMap)**|
 |**2026-12-14**|**ScaleMore: Scaling Object Motion Representations for Robotic Manipulation**|Shouwang Huang et.al.|[2612.22658](http://arxiv.org/abs/2612.22658)|<span class="null">—</span>|
 |**2026-12-14**|**GeoPilot: Pretrained Geometry Transformers as Endpoint Predictors for Iterative 3D Reconstruction**|Qianliang Wu et.al.|[2612.22227](http://arxiv.org/abs/2612.22227)|<span class="null">—</span>|
 |**2026-12-14**|**Spatial learning for visually impaired students based on rapid 3D reconstruction**|Shiqi Huang et.al.|[2612.21798](http://arxiv.org/abs/2612.21798)|**[link](https://github.com/shiqi1717123/video-to-spatial-learning)**|
