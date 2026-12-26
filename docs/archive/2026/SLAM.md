@@ -1,8 +1,18 @@
 ## SLAM (2026)
-> 237 papers, [archive 2026](./README.md)
+> 247 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-24**|**GeoMo: Geometry Is Enough for Camera-Motion Recognition**|Zeteng Lin et.al.|[2612.41154](http://arxiv.org/abs/2612.41154)|<span class="null">—</span>|
+|**2026-12-24**|**HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model**|Junxiang Pang et.al.|[2612.41122](http://arxiv.org/abs/2612.41122)|<span class="null">—</span>|
+|**2026-12-24**|**AdaFF-SLAM: Dense Monocular SLAM with Adaptive Feed-forward Mapping**|Lipu Zhou et.al.|[2612.41073](http://arxiv.org/abs/2612.41073)|<span class="null">—</span>|
+|**2026-12-24**|**Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions**|Junsung Park et.al.|[2612.40520](http://arxiv.org/abs/2612.40520)|<span class="null">—</span>|
+|**2026-12-24**|**NeuROAM: A Dataset for Large-Scale, Heterogeneous, Multi-Robot SLAM with Real Communication Measurements**|Aniket Gupta et.al.|[2612.40204](http://arxiv.org/abs/2612.40204)|<span class="null">—</span>|
+|**2026-12-23**|**Blink: Efficient Egocentric Video Labeling for Robot Foundation Models**|Runyu Lu et.al.|[2612.40092](http://arxiv.org/abs/2612.40092)|<span class="null">—</span>|
+|**2026-12-22**|**Navigate on the Fly: Efficient Graph-Based Visual Navigation in Complex Scenes from Monocular Video Without a Map**|Mihai Pîrvu et.al.|[2612.36778](http://arxiv.org/abs/2612.36778)|<span class="null">—</span>|
+|**2026-12-22**|**Certified Evidence Reuse for 3D Scene Memory Under SLAM Pose Revisions**|Mohamed Gallai et.al.|[2612.36775](http://arxiv.org/abs/2612.36775)|<span class="null">—</span>|
+|**2026-12-21**|**DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction**|Xudong Jiang et.al.|[2612.35478](http://arxiv.org/abs/2612.35478)|**[link](https://github.com/cvg/dmap)**|
+|**2026-12-21**|**RewriteSLAM: Rewriting Visual Memory for a Changing World**|Chang Sun et.al.|[2612.34614](http://arxiv.org/abs/2612.34614)|<span class="null">—</span>|
 |**2026-12-17**|**Conscious Frontier Analysis Model: Learning-Based Path Planning for PointGoal Navigation**|Shri Harish Manoharan et.al.|[2612.29779](http://arxiv.org/abs/2612.29779)|<span class="null">—</span>|
 |**2026-12-17**|**MoM: Metric World Mapping on Maps**|Hengyi Wang et.al.|[2612.28885](http://arxiv.org/abs/2612.28885)|<span class="null">—</span>|
 |**2026-12-16**|**SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar**|Jan Steckel et.al.|[2612.26667](http://arxiv.org/abs/2612.26667)|**[link](https://github.com/Cosys-Lab/SpokeSLAM)**|
